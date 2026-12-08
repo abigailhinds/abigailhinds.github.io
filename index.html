@@ -121,72 +121,101 @@
 
         <div class="project-card">
 
-            <img src="images/food-forge.png"
-                 alt="FoodForge Application"
+            <a href="images/foodforge-home.jpg" target="_blank" class="project-image-link">
+            <img src="images/foodforge-home.jpg"
+                 alt="FoodForge ingredient selection page"
                  class="project-image">
+            </a>
 
             <div class="project-content">
 
-                <h3>FoodForge (Work In Progress)</h3>
+                <h3>FoodForge</h3>
 
                 <p>
-                    FoodForge is a recipe recommendation and generation
-                    application designed to help users find recipes based on
-                    available ingredients, dietary preferences, and nutritional
-                    goals. Matching recipes are retrieved from a database, and
-                    when no suitable recipe exists, an AI service can generate
-                    a custom recipe.
+                    A recipe app built by a team of three in my Client-Server
+                    Programming course. Users pick the ingredients they have,
+                    optional macro goals, and food preferences (cuisine, diet,
+                    flavor). FoodForge finds matching recipes in its database,
+                    and an AI agent can create a new recipe from those
+                    ingredients, with nutrition calculated from real USDA data.
+                    Users can save, edit, and delete recipes in a Recipe Library.
                 </p>
 
                 <p>
                     <strong>Technologies:</strong>
-                    React, Node.js, Express, SQL
-                </p>
-
-                <p>
-                    <strong>Current Challenge:</strong>
-                    Designing a relational database structure that efficiently
-                    connects recipes, ingredients, user preferences, and
-                    generated content.
-                </p>
-
-                <p>
-                    <strong>Current Focus:</strong>
-                    Database design, application architecture, and integrating
-                    frontend and backend functionality.
+                    React, Node.js, Express, SQLite, REST APIs, OpenAPI/Swagger,
+                    USDA FoodData Central API, Groq (LLM)
                 </p>
 
                 <p>
                     <strong>Architecture:</strong>
-                    React frontend → Node.js/Express REST API → SQL database,
-                    with an external AI service called by the backend when no
-                    matching recipe is found.
+                    A React frontend talks to an API gateway, which routes
+                    requests to three microservices: recipes, nutrition, and
+                    the AI agent.
                 </p>
 
+                <p><strong>My Contributions</strong> (owner of the recipe service):</p>
+
+                <ul class="contributions">
+                    <li>
+                        Designed the database: the ER diagram and relational
+                        schema for recipes, ingredients, cuisines, diets, and
+                        flavors, and the SQL schema built from them, with keys
+                        and constraints such as case-insensitive unique names
+                        and non-negative nutrition values.
+                    </li>
+                    <li>
+                        Built the recipe CRUD API (list, view, create, edit,
+                        delete) with server-side validation and consistent
+                        error responses.
+                    </li>
+                    <li>
+                        Wrote transactional saves so a recipe and all its
+                        ingredient, diet, and flavor links are stored together
+                        or not at all.
+                    </li>
+                    <li>
+                        Calculated nutrition per serving on the server by
+                        calling the nutrition service for each ingredient.
+                    </li>
+                    <li>
+                        Wrote OpenAPI specs and Swagger docs for two services,
+                        tested every status code, and served as Scrum master
+                        for the final sprint.
+                    </li>
+                </ul>
+
                 <details class="project-docs">
-                    <summary>Design Documentation</summary>
+                    <summary>Design Documentation &amp; Screenshots</summary>
 
-                    <p>
-                        Documentation will be added here as development
-                        progresses.
-                    </p>
-
-                    <!-- Uncomment and update as each artifact is ready:
                     <figure>
-                        <img src="images/foodforge-erd.png" alt="FoodForge ER diagram">
+                        <a href="images/foodforge-recipe.jpg" target="_blank">
+                            <img src="images/foodforge-recipe.jpg"
+                                 alt="FoodForge AI-generated recipe with nutrition per serving">
+                        </a>
+                        <figcaption>AI-generated recipe with nutrition calculated per serving (click to enlarge)</figcaption>
+                    </figure>
+
+                    <figure>
+                        <a href="images/foodforge-architecture.png" target="_blank">
+                            <img src="images/foodforge-architecture.png"
+                                 alt="FoodForge microservices architecture diagram">
+                        </a>
+                        <figcaption>Microservices architecture (click to enlarge)</figcaption>
+                    </figure>
+
+                    <!-- Add when ready (save the images in images/ first):
+                    <figure>
+                        <a href="images/foodforge-erd.png" target="_blank">
+                            <img src="images/foodforge-erd.png" alt="FoodForge ER diagram">
+                        </a>
                         <figcaption>ER diagram</figcaption>
                     </figure>
                     <figure>
-                        <img src="images/foodforge-schema.png" alt="FoodForge database schema">
+                        <a href="images/foodforge-schema.png" target="_blank">
+                            <img src="images/foodforge-schema.png" alt="FoodForge relational schema">
+                        </a>
                         <figcaption>Relational schema</figcaption>
-                    </figure>
-                    <figure>
-                        <img src="images/foodforge-architecture.png" alt="FoodForge application architecture">
-                        <figcaption>Application architecture</figcaption>
-                    </figure>
-                    <figure>
-                        <img src="images/foodforge-screenshot.png" alt="FoodForge screenshot">
-                        <figcaption>Application screenshot</figcaption>
                     </figure>
                     -->
                 </details>
@@ -204,9 +233,11 @@
 
         <div class="project-card">
 
+            <a href="images/donut-dash-erd.png" target="_blank" class="project-image-link">
             <img src="images/donut-dash-erd.png"
                  alt="Donut Dash entity-relationship diagram"
                  class="project-image">
+            </a>
 
             <div class="project-content">
 
@@ -255,9 +286,9 @@
                     <summary>View Relational Schema</summary>
 
                     <figure>
-                        <img src="images/donut-dash-schema.png"
-                             alt="Donut Dash mapped relational schema">
-                        <figcaption>Mapped relational schema</figcaption>
+                        <a href="images/donut-dash-schema.png" target="_blank"><img src="images/donut-dash-schema.png"
+                             alt="Donut Dash mapped relational schema"></a>
+                        <figcaption>Mapped relational schema (click to enlarge)</figcaption>
                     </figure>
                 </details>
 
@@ -267,9 +298,11 @@
 
         <div class="project-card">
 
+            <a href="images/database-project.png" target="_blank" class="project-image-link">
             <img src="images/database-project.png"
                  alt="SQL Database Simulator Output"
                  class="project-image">
+            </a>
 
             <div class="project-content">
 
@@ -305,9 +338,11 @@
 
         <div class="project-card">
 
+            <a href="images/car-route-planner.png" target="_blank" class="project-image-link">
             <img src="images/car-route-planner.png"
                  alt="Car Route Planner and Safety Checker"
                  class="project-image">
+            </a>
 
             <div class="project-content">
 

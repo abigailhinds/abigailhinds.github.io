@@ -213,11 +213,21 @@ section h2 {
     line-height: 1.8;
 }
 
+.project-image-link {
+    flex-shrink: 0;
+    align-self: flex-start;
+    cursor: zoom-in;
+}
+
+.project-image-link:hover .project-image {
+    box-shadow: 0 6px 18px rgba(0,0,0,.2);
+}
+
 .project-image {
-    width: 400px;
+    width: 480px;
     height: auto;
 
-    max-height: 300px;
+    max-height: 380px;
 
     object-fit: contain;
 
@@ -260,6 +270,8 @@ section h2 {
 
 .project-docs img {
     max-width: 100%;
+    max-height: 500px;
+    cursor: zoom-in;
     border-radius: 8px;
     box-shadow: 0 4px 10px rgba(0,0,0,.1);
 }
@@ -373,6 +385,7 @@ footer {
         flex-direction: column;
     }
 
+    .project-image-link,
     .project-image {
         width: 100%;
         height: auto;
